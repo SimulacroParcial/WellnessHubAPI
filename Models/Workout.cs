@@ -1,5 +1,5 @@
 namespace WellnessHub.API.Models;
-// estructura del d
+// estructura del programa para workouts
 public class Workout
 {
     public int Id { get; set; }
